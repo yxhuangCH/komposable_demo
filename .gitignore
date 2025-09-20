@@ -91,3 +91,10 @@ lint/tmp/
 # lint/reports/
 .idea/jarRepositories.xml
 .idea/compiler.xml
+.idea/AndroidProjectSystem.xml
+.idea/deploymentTargetSelector.xml
+.idea/inspectionProfiles/
+.idea/kotlinc.xml
+.idea/migrations.xml
+.idea/runConfigurations.xml
+
