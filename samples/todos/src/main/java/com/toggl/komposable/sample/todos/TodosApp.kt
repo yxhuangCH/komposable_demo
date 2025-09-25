@@ -31,6 +31,8 @@ import com.toggl.komposable.extensions.combine
 import com.toggl.komposable.extensions.createStore
 import com.toggl.komposable.extensions.forEachList
 import com.toggl.komposable.extensions.pullback
+import com.toggl.komposable.sample.todos.profile.AppState
+import com.toggl.komposable.sample.todos.profile.ProfileAllReducer
 import com.toggl.komposable.sample.todos.title.Title
 import com.toggl.komposable.sample.todos.title.TitleAction
 import com.toggl.komposable.sample.todos.title.TitleReducer
@@ -42,6 +44,7 @@ import com.toggl.komposable.utils.debugChanges
 import com.toggl.komposable.utils.simplePrinter
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import kotlin.coroutines.CoroutineContext
 
 val todosAppReducer: Reducer<TodosState, TodosAction> = combine(
