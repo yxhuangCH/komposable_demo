@@ -91,3 +91,4 @@ lint/tmp/
 # lint/reports/
 .idea/jarRepositories.xml
 .idea/compiler.xml
+.idea/
